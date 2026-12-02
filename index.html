@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIND</title>
+  <link rel="canonical" href="https://mindsimulator.si/">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <h1 class="brand"><a href="./">MIND</a></h1>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" hidden>
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <div class="site-nav-links">
+          <a href="docs/">Documentation</a>
+          <a href="https://hengyezhu.github.io/category/mind.html">Blog</a>
+          <a href="https://github.com/hengyezhu/MindSimulator.jl">GitHub</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="MIND">
+      <div class="hero-inner">
+        <img class="project-logo" src="docs/assets/logo.png" width="1183" height="746" alt="MIND logo">
+        <p class="intro">MIND is designed for GPU-native simulation of Multiscale Integrative Neuronal Dynamics.</p>
+        <div class="hero-actions">
+          <a class="github-button" href="https://github.com/hengyezhu/MindSimulator.jl"><span class="star" aria-hidden="true">&#xf005;</span>GitHub</a>
+        </div>
+      </div>
+    </section>
+    <section class="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="features-title">
+          <h2 id="features-heading">Features</h2>
+          <p>MIND has features that sets it apart among Computational Neuroscience Simulators</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>ROI-Centered Modeling</h3>
+            <p>MIND supports different levels of detail across regions of interest. Microscale mechanisms can be evaluated through brain-wide propagation, while the whole-brain model incorporates finer-grained neuronal dynamics in selected regions.</p>
+          </article>
+          <article class="feature">
+            <h3>Extended NMODL</h3>
+            <p>MIND extends NMODL to describe neuronal mechanisms and NMMs in a unified modeling framework. ROIs can use different NMMs or even models at different scales (alone or in combination). Familiar MOD syntax makes MIND easier for NEURON Simulator users to learn.</p>
+          </article>
+          <article class="feature">
+            <h3>Differentiable Programming</h3>
+            <p>Coming soon.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>MIND: Multiscale Integrative Neuronal Dynamics</p>
+    </div>
+  </footer>
+</body>
+</html>
