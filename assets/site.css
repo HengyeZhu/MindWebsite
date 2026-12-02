@@ -212,18 +212,6 @@ body {
   line-height: 1.1;
 }
 
-.site-footer {
-  padding-block: 1.5rem 3rem;
-  background: var(--masthead);
-  font-weight: 300;
-  letter-spacing: 1px;
-}
-
-.site-footer p {
-  max-width: 650px;
-  margin: 0 auto;
-}
-
 @media (min-width: 576px) {
   .container { max-width: 540px; }
   .hero-inner { padding-block: calc(1rem + 30px); }
